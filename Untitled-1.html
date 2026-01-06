@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ihsan | IzzzBot Official</title>
+
+    <style>
+        body {
+            margin: 0;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        header {
+            padding: 40px;
+            background-color: rgba(0, 0, 0, 0.4);
+        }
+
+        .card {
+            background-color: rgba(255, 255, 255, 0.12);
+            margin: 30px auto;
+            padding: 25px;
+            width: 80%;
+            max-width: 500px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+        }
+
+        button {
+            padding: 12px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #00c6ff;
+            color: black;
+        }
+
+        footer {
+            margin-top: 50px;
+            padding: 15px;
+            font-size: 14px;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>👑 Ihsan's Website</h1>
+        <p>Home of IzzzBot 🤖</p>
+    </header>
+
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            Hello! I am <b>Ihsan</b>.<br>
+            I love coding, chess, and building bots.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>IzzzBot 🤖</h2>
+        <p id="botText">Hi! I am IzzzBot. Click the button below 👇</p>
+        <br>
+        <button onclick="talk()">Talk to IzzzBot</button>
+    </div>
+
+    <footer>
+        © 2026 Ihsan | Built using VS Code
+    </footer>
+
+    <script>
+        function talk() {
+            const responses = [
+                "Hello Ihsan! Ready to code? 💻",
+                "IzzzBot is online 🤖",
+                "Chess or coding today? ♟️",
+                "You are doing great! 🚀",
+                "This website is going online 🌍"
+            ];
+
+            const randomIndex = Math.floor(Math.random() * responses.length);
+            document.getElementById("botText").innerText = responses[randomIndex];
+        }
+    </script>
+
+</body>
+</html>
